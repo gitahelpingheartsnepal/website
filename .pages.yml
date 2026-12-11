@@ -1,0 +1,35 @@
+# Pages CMS config (https://pagescms.org) — lets the team add projects, photos and videos
+# from a simple web form at https://app.pagescms.org (log in with GitHub).
+media:
+  input: images/uploads
+  output: /images/uploads
+
+content:
+  - name: projects
+    label: Projects / कार्यक्रम
+    type: file
+    path: data/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Title (English)", type: string, required: true }
+          - { name: title_ne, label: "शीर्षक (नेपाली)", type: string }
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [Blood donation, Health, Education, Culture, Social service, Other]
+          - { name: date, label: "Date", type: date }
+          - { name: location, label: "Place", type: string }
+          - { name: summary, label: "Short description (English)", type: text }
+          - { name: summary_ne, label: "छोटो विवरण (नेपाली)", type: text }
+          - { name: details, label: "Full story (English, optional)", type: text }
+          - { name: details_ne, label: "पूरा विवरण (नेपाली, optional)", type: text }
+          - { name: cover, label: "Main photo", type: image }
+          - { name: photos, label: "More photos", type: image, list: true }
+          - { name: video_link, label: "YouTube or Facebook video link", type: string }
+          - { name: video_file, label: "Or upload a short video (under 25 MB)", type: file }
