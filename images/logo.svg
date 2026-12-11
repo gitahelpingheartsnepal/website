@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Gita Helping Hearts, Nepal logo">
+  <defs>
+    <path id="top" d="M 32 120 A 88 88 0 0 1 208 120"/>
+    <path id="bottom" d="M 26 120 A 94 94 0 0 0 214 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#fffaf2" stroke="#1d2a6e" stroke-width="6"/>
+  <circle cx="120" cy="120" r="72" fill="#1d2a6e"/>
+  <text font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-size="21" font-weight="700" fill="#1d2a6e" letter-spacing="1">
+    <textPath href="#top" startOffset="50%" text-anchor="middle">गीता सहयोगी मनहरु नेपाल</textPath>
+  </text>
+  <text font-family="Mukta, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1d2a6e" letter-spacing="2">
+    <textPath href="#bottom" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">GITA HELPING HEARTS · NEPAL</textPath>
+  </text>
+  <circle cx="22" cy="120" r="4" fill="#d7263d"/>
+  <circle cx="218" cy="120" r="4" fill="#d7263d"/>
+  <!-- simplified Nepal outline -->
+  <path d="M60 104 L72 94 L88 92 L102 99 L120 103 L138 110 L156 114 L172 119 L184 121 L186 136 L172 139 L154 137 L134 132 L114 127 L96 121 L78 116 L64 113 Z"
+        fill="none" stroke="#fffaf2" stroke-width="2.2" stroke-linejoin="round" opacity=".9"/>
+  <!-- heart -->
+  <path d="M120 170 C 92 150 84 136 92 126 C 99 117 112 119 120 130 C 128 119 141 117 148 126 C 156 136 148 150 120 170 Z"
+        fill="#d7263d" stroke="#fffaf2" stroke-width="3"/>
+</svg>
