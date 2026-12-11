@@ -1,0 +1,30 @@
+{
+  "projects": [
+    {
+      "title": "Blood Donation Program",
+      "title_ne": "रक्तदान कार्यक्रम",
+      "category": "Blood donation",
+      "date": "",
+      "location": "Thaiba, Godawari-14, Lalitpur",
+      "summary": "A community blood donation program organized by Gita Helping Hearts, Nepal to collect blood for patients in need.",
+      "summary_ne": "बिरामीहरूका लागि रगत संकलन गर्न गीता सहयोगी मनहरु नेपालद्वारा आयोजित सामुदायिक रक्तदान कार्यक्रम।",
+      "cover": "/images/blood-donation-banner.jpg",
+      "photos": [],
+      "video_link": "",
+      "video_file": ""
+    },
+    {
+      "title": "Food for People in Need",
+      "title_ne": "खाँचोमा परेकाहरूलाई खाना वितरण",
+      "category": "Social service",
+      "date": "",
+      "location": "",
+      "summary": "Our volunteers serve warm meals to people living on the streets and others in need.",
+      "summary_ne": "हाम्रा स्वयंसेवकहरूले सडकमा बस्ने र खाँचोमा परेका मानिसहरूलाई तातो खाना खुवाउँछन्।",
+      "cover": "/images/uploads/food-distribution-01.jpg",
+      "photos": [],
+      "video_link": "",
+      "video_file": ""
+    }
+  ]
+}
